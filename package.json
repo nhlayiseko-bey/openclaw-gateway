@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-gateway",
+  "version": "1.0.0",
+  "description": "Minimal OpenClaw gateway deployment for MILA-AI",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/run-gateway.js",
+    "start:replit": "node scripts/run-gateway.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock": "^3.1022.0",
+    "grammy": "^1.41.1",
+    "openclaw": "^2026.4.1"
+  }
+}
